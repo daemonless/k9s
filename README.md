@@ -17,12 +17,6 @@ k9s, the Kubernetes terminal UI, with kubectl, on FreeBSD. Mount your kubeconfig
 | **Source** | [https://github.com/derailed/k9s](https://github.com/derailed/k9s) |
 | **Website** | [https://k9scli.io/](https://k9scli.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Most users — recommended. |
-| `latest` / `pkg-latest` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
-
 ## Deployment
 
 ### Podman CLI
@@ -60,6 +54,12 @@ Settings, skins, plugins and k9s's own logs go to `/config`; mount it to keep th
 |------|-------------|
 | `/kubeconfig` | Your kubeconfig, read-only (KUBECONFIG points here) |
 | `/config` | k9s settings, skins, plugins and logs (Optional) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Most users — recommended. |
+| `latest` / `pkg-latest` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)

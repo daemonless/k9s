@@ -61,7 +61,7 @@ Settings, skins, plugins and k9s's own logs go to `/config`; mount it to keep th
 | `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Most users — recommended. |
 | `latest` / `pkg-latest` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
 
-**Architectures:** amd64
+**Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
 **Base:** FreeBSD 15.1
 

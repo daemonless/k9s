@@ -3,7 +3,7 @@ x-daemonless:
   class: "cli"
   title: "k9s"
   icon: ":simple-kubernetes:"
-  category: "Utilities"
+  category: "DevOps"
   description: "k9s, the Kubernetes terminal UI, with kubectl, on FreeBSD. Mount your kubeconfig and run it interactively."
   upstream_url: "https://github.com/derailed/k9s"
   web_url: "https://k9scli.io/"
